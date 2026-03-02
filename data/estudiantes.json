@@ -1,0 +1,91 @@
+{
+  "1b6df48f": {
+    "id": "1b6df48f",
+    "nombre": "camilo cortes",
+    "email": "ccbenavidc@eafit.edu.co",
+    "fecha_registro": "2026-03-02T13:28:07.713191",
+    "competencias": {
+      "Interpretación": {
+        "competencia": "Interpretación",
+        "nivel_actual": "Baja",
+        "correctas_consecutivas": 0,
+        "total_preguntas": 0,
+        "total_correctas": 0,
+        "preguntas_respondidas": [],
+        "temas_trabajados": {},
+        "fecha_ultimo_intento": null
+      },
+      "Formulación": {
+        "competencia": "Formulación",
+        "nivel_actual": "Baja",
+        "correctas_consecutivas": 0,
+        "total_preguntas": 0,
+        "total_correctas": 0,
+        "preguntas_respondidas": [],
+        "temas_trabajados": {},
+        "fecha_ultimo_intento": null
+      },
+      "Argumentación": {
+        "competencia": "Argumentación",
+        "nivel_actual": "Baja",
+        "correctas_consecutivas": 0,
+        "total_preguntas": 0,
+        "total_correctas": 0,
+        "preguntas_respondidas": [],
+        "temas_trabajados": {},
+        "fecha_ultimo_intento": null
+      }
+    },
+    "sesiones": [
+      {
+        "id": "SES_1b6df48f_1772460583.003647",
+        "estudiante_id": "1b6df48f",
+        "modo": "Simulacro",
+        "competencia_enfoque": "Interpretación",
+        "fecha_inicio": "2026-03-02T14:09:43.003657",
+        "fecha_fin": "2026-03-02T14:09:48.952206",
+        "preguntas_respondidas": [],
+        "tiempo_total": 0
+      }
+    ]
+  },
+  "f41c0856": {
+    "id": "f41c0856",
+    "nombre": "Admin",
+    "email": "hmontoy6@eafit.edu.co",
+    "fecha_registro": "2026-03-02T13:32:23.392850",
+    "competencias": {
+      "Interpretación": {
+        "competencia": "Interpretación",
+        "nivel_actual": "Baja",
+        "correctas_consecutivas": 0,
+        "total_preguntas": 0,
+        "total_correctas": 0,
+        "preguntas_respondidas": [],
+        "temas_trabajados": {},
+        "fecha_ultimo_intento": null
+      },
+      "Formulación": {
+        "competencia": "Formulación",
+        "nivel_actual": "Baja",
+        "correctas_consecutivas": 0,
+        "total_preguntas": 0,
+        "total_correctas": 0,
+        "preguntas_respondidas": [],
+        "temas_trabajados": {},
+        "fecha_ultimo_intento": null
+      },
+      "Argumentación": {
+        "competencia": "Argumentación",
+        "nivel_actual": "Baja",
+        "correctas_consecutivas": 0,
+        "total_preguntas": 0,
+        "total_correctas": 0,
+        "preguntas_respondidas": [],
+        "temas_trabajados": {},
+        "fecha_ultimo_intento": null
+      }
+    },
+    "sesiones": []
+  }
+}

@@ -1,0 +1,16 @@
+[client]
+# For Codespaces environment
+showErrorDetails = true
+toolbarMode = "viewer"
+
+[server]
+# Security settings for Codespaces
+enableXsrfProtection = false
+enableCORS = false
+port = 8501
+headless = true
+runOnSave = true
+maxUploadSize = 200
+
+[logger]
+level = "info"

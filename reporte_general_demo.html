@@ -1,0 +1,303 @@
+
+        <!DOCTYPE html>
+        <html lang="es">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Reporte General de Progreso</title>
+            <style>
+                * {
+                    margin: 0;
+                    padding: 0;
+                    box-sizing: border-box;
+                }
+                
+                body {
+                    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                    padding: 20px;
+                    color: #333;
+                }
+                
+                .container {
+                    max-width: 900px;
+                    margin: 0 auto;
+                    background: white;
+                    border-radius: 12px;
+                    box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+                    padding: 40px;
+                }
+                
+                .header {
+                    text-align: center;
+                    margin-bottom: 40px;
+                    border-bottom: 3px solid #667eea;
+                    padding-bottom: 20px;
+                }
+                
+                .header h1 {
+                    color: #667eea;
+                    font-size: 2.5em;
+                    margin-bottom: 10px;
+                }
+                
+                .header p {
+                    color: #666;
+                    font-size: 1.1em;
+                }
+                
+                .student-info {
+                    background: #f8f9ff;
+                    padding: 15px 20px;
+                    border-radius: 8px;
+                    margin-bottom: 30px;
+                    border-left: 4px solid #667eea;
+                }
+                
+                .student-info p {
+                    margin: 5px 0;
+                    color: #555;
+                }
+                
+                .section {
+                    margin-bottom: 30px;
+                }
+                
+                .section h2 {
+                    color: #764ba2;
+                    font-size: 1.8em;
+                    margin-bottom: 20px;
+                    border-bottom: 2px solid #667eea;
+                    padding-bottom: 10px;
+                }
+                
+                .competencia {
+                    background: #f0f4ff;
+                    padding: 20px;
+                    margin-bottom: 15px;
+                    border-radius: 8px;
+                    border-left: 5px solid #667eea;
+                }
+                
+                .competencia h3 {
+                    color: #667eea;
+                    margin-bottom: 10px;
+                    font-size: 1.3em;
+                }
+                
+                .metric {
+                    display: grid;
+                    grid-template-columns: 1fr 1fr;
+                    gap: 15px;
+                    margin-top: 10px;
+                }
+                
+                .metric-item {
+                    background: white;
+                    padding: 10px 15px;
+                    border-radius: 6px;
+                    border-bottom: 3px solid #667eea;
+                }
+                
+                .metric-label {
+                    color: #666;
+                    font-size: 0.9em;
+                    font-weight: 600;
+                }
+                
+                .metric-value {
+                    color: #667eea;
+                    font-size: 1.5em;
+                    font-weight: bold;
+                    margin-top: 5px;
+                }
+                
+                .progress-bar {
+                    width: 100%;
+                    height: 20px;
+                    background: #e0e0e0;
+                    border-radius: 10px;
+                    overflow: hidden;
+                    margin-top: 10px;
+                }
+                
+                .progress-fill {
+                    height: 100%;
+                    background: linear-gradient(90deg, #667eea, #764ba2);
+                    border-radius: 10px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    color: white;
+                    font-weight: bold;
+                    font-size: 0.85em;
+                }
+                
+                .footer {
+                    text-align: center;
+                    margin-top: 40px;
+                    padding-top: 20px;
+                    border-top: 2px solid #e0e0e0;
+                    color: #999;
+                    font-size: 0.9em;
+                }
+                
+                .badge {
+                    display: inline-block;
+                    padding: 5px 12px;
+                    background: #667eea;
+                    color: white;
+                    border-radius: 20px;
+                    font-size: 0.9em;
+                    margin-right: 8px;
+                    margin-top: 8px;
+                }
+                
+                .badge.excelente {
+                    background: #10b981;
+                }
+                
+                .badge.bueno {
+                    background: #f59e0b;
+                }
+                
+                .badge.mejorable {
+                    background: #ef4444;
+                }
+                
+                @media print {
+                    body {
+                        background: white;
+                    }
+                    
+                    .container {
+                        box-shadow: none;
+                    }
+                }
+            </style>
+        </head>
+        <body>
+            <div class="container">
+                <div class="header">
+                    <h1>🎓 SaberProEAFIT Coach</h1>
+                    <h1>Reporte General de Progreso</h1>
+                    <p>Razonamiento Cuantitativo Saber Pro</p>
+                </div>
+                
+                <div class="student-info">
+                    <p><strong>Estudiante:</strong> Demo Estudiante</p>
+                    <p><strong>ID:</strong> demo1234</p>
+                    <p><strong>Fecha de Reporte:</strong> 02 de March de 2026</p>
+                </div>
+        
+                <div class="section">
+                    <h2>📈 Resumen General</h2>
+                    <div class="metric">
+                        <div class="metric-item">
+                            <div class="metric-label">Total de Sesiones</div>
+                            <div class="metric-value">3</div>
+                        </div>
+                        <div class="metric-item">
+                            <div class="metric-label">Preguntas Respondidas</div>
+                            <div class="metric-value">9</div>
+                        </div>
+                        <div class="metric-item">
+                            <div class="metric-label">Respuestas Correctas</div>
+                            <div class="metric-value" style="color: #10b981;">7</div>
+                        </div>
+                        <div class="metric-item">
+                            <div class="metric-label">Tasa General</div>
+                            <div class="metric-value">77.8%</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <h2>🎯 Estado por Competencia</h2>
+            
+                    <div class="competencia">
+                        <h3>Interpretación</h3>
+                        <div><span class="badge bueno">Bueno</span></div>
+                        <div class="metric">
+                            <div class="metric-item">
+                                <div class="metric-label">Nivel Actual</div>
+                                <div class="metric-value">Baja</div>
+                            </div>
+                            <div class="metric-item">
+                                <div class="metric-label">Tasa de Acierto</div>
+                                <div class="metric-value">66.7%</div>
+                            </div>
+                            <div class="metric-item">
+                                <div class="metric-label">Preguntas</div>
+                                <div class="metric-value">2/3</div>
+                            </div>
+                            <div class="metric-item">
+                                <div class="metric-label">Racha</div>
+                                <div class="metric-value">1 🔥</div>
+                            </div>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 66.7%">66.7%</div>
+                        </div>
+                    </div>
+                
+                    <div class="competencia">
+                        <h3>Formulación</h3>
+                        <div><span class="badge bueno">Bueno</span></div>
+                        <div class="metric">
+                            <div class="metric-item">
+                                <div class="metric-label">Nivel Actual</div>
+                                <div class="metric-value">Baja</div>
+                            </div>
+                            <div class="metric-item">
+                                <div class="metric-label">Tasa de Acierto</div>
+                                <div class="metric-value">66.7%</div>
+                            </div>
+                            <div class="metric-item">
+                                <div class="metric-label">Preguntas</div>
+                                <div class="metric-value">2/3</div>
+                            </div>
+                            <div class="metric-item">
+                                <div class="metric-label">Racha</div>
+                                <div class="metric-value">1 🔥</div>
+                            </div>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 66.7%">66.7%</div>
+                        </div>
+                    </div>
+                
+                    <div class="competencia">
+                        <h3>Argumentación</h3>
+                        <div><span class="badge excelente">Excelente</span></div>
+                        <div class="metric">
+                            <div class="metric-item">
+                                <div class="metric-label">Nivel Actual</div>
+                                <div class="metric-value">Media</div>
+                            </div>
+                            <div class="metric-item">
+                                <div class="metric-label">Tasa de Acierto</div>
+                                <div class="metric-value">100.0%</div>
+                            </div>
+                            <div class="metric-item">
+                                <div class="metric-label">Preguntas</div>
+                                <div class="metric-value">3/3</div>
+                            </div>
+                            <div class="metric-item">
+                                <div class="metric-label">Racha</div>
+                                <div class="metric-value">1 🔥</div>
+                            </div>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 100.0%">100.0%</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer">
+                    <p>Este reporte es evidencia del trabajo realizado en SaberProEAFIT Coach</p>
+                    <p>Generado: 02/03/2026 12:18:56</p>
+                </div>
+            </div>
+        </body>
+        </html>
+        

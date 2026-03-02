@@ -1,0 +1,50 @@
+{
+  "tipo": "general",
+  "fecha_generacion": "2026-03-02T12:18:56.958790",
+  "estudiante": {
+    "nombre": "Demo Estudiante",
+    "id": "demo1234",
+    "fecha_registro": "2026-03-02T12:18:56.958541"
+  },
+  "resumen_competencias": {
+    "Interpretación": {
+      "nivel_actual": "Baja",
+      "tasa_acierto": "66.7%",
+      "total_preguntas": 3,
+      "total_correctas": 2,
+      "racha_correctas": 1,
+      "temas_trabajados": {
+        "estadistica": 3
+      },
+      "ultimo_intento": "2026-03-02T12:18:56.958639"
+    },
+    "Formulación": {
+      "nivel_actual": "Baja",
+      "tasa_acierto": "66.7%",
+      "total_preguntas": 3,
+      "total_correctas": 2,
+      "racha_correctas": 1,
+      "temas_trabajados": {
+        "geometria": 3
+      },
+      "ultimo_intento": "2026-03-02T12:18:56.958696"
+    },
+    "Argumentación": {
+      "nivel_actual": "Media",
+      "tasa_acierto": "100.0%",
+      "total_preguntas": 3,
+      "total_correctas": 3,
+      "racha_correctas": 1,
+      "temas_trabajados": {
+        "logica": 3
+      },
+      "ultimo_intento": "2026-03-02T12:18:56.958782"
+    }
+  },
+  "estadisticas_globales": {
+    "total_sesiones": 3,
+    "total_preguntas": 9,
+    "total_aciertos": 7,
+    "tasa_acierto_general": "77.8%"
+  }
+}
